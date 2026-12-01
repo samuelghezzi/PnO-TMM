@@ -9,7 +9,8 @@ The aim of the project was to design and optimize multilayer thin-film structure
 
 The project makes extensive use of the `tmm_fast` Python library to simulate the reflectance and transmittance of multilayer optical structures as a function of wavelength, angle of incidence, polarization, material composition, and layer thickness.
 
-A report, a presentation, and a poster were part of the final evaluation. 
+NOTE: A report, a presentation, and a poster were part of the final evaluation. 
+Most of the project is not available due to copyright.
 
 ## Applications
 
